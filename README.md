@@ -70,6 +70,7 @@ It works best with access to your Google Search Console data, which is free.
 
 - [Smooth Operator](https://github.com/hypelust/smooth-operator), for websites that feel crafted, not generated.
 - [Ads That Stick](https://github.com/hypelust/ads-that-stick), for social media ads people remember.
+- [Boost Your Mac](https://github.com/hypelust/boostyourmac), for a clean and quick Mac without a paid cleaner app.
 
 ## Contributing
 
