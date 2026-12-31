@@ -2,31 +2,32 @@
 
 A skill for Claude that helps a site get found on Google and in AI answers, without tricks and without a paid tool.
 
-SEO Scout gives Claude 50 rules for choosing searches, reading competitors, writing pages and fixing traffic drops. Every rule says where it comes from, so you can tell an official rule from a habit.
+SEO Scout gives Claude 65 rules for choosing searches, reading competitors, writing pages and fixing traffic drops. Every rule says where it comes from, so you can tell an official rule from a habit.
 
 ## What makes it different
 
-- **Every rule has a label.** (Google) or (OpenAI) means official documentation, (Study) means published data, and (Practice) means common sense that no search engine has confirmed.
+- **Every rule has a label.** (Google), (Microsoft), (OpenAI), (Anthropic) or (Perplexity) means official documentation, (Study) means published data, and (Practice) means common sense that no search engine has confirmed.
 - **It starts with your competitors.** It reads three sites that already win your search and shows what all of them do, what only one does, and what nobody does yet.
 - **It gives you the exact change.** You get the page, what it says now, the new text, why, and how sure the advice is.
+- **It checks AI answers properly.** AI tools give a different list almost every time, so it counts how often you are named over many tries, not your place in one answer.
 - **It stays honest.** No fake reviews, authors or dates, no bought links, and no promised positions.
-- **It is up to date.** Facts were checked in December 2026, including what no longer works, such as FAQ results in Google.
+- **It is up to date.** Facts were checked in December 2026, including Google's December 2026 updates and what no longer works, such as FAQ results in Google.
 
 ## What's inside
 
 | Part | Covers | Rules |
 |---|---|---|
-| 1. Can Google see it? | Indexing, duplicate addresses, sitemap, links, speed, languages | 8 |
-| 2. Choose searches worth winning | Search Console, what Google shows, AI answers, business value | 5 |
+| 1. Can Google see it? | Indexing, duplicate addresses, phone version, sitemap, links, speed, languages | 9 |
+| 2. Choose searches worth winning | Search Console, long questions, what Google shows, topic families, AI answers, business value | 7 |
 | 3. Read three competitors | A 9 step check you can do with a browser | Steps |
-| 4. Build the best page | Answer first, titles, headings, authors, dates, pictures, markup | 11 |
-| 5. Be the source AI answers use | AI Overviews, AI Mode, ChatGPT search, and what to skip | 5 |
+| 4. Build the best page | Answer first, an interview with the person who knows, the right shape, titles, headings, authors, dates, pictures, markup | 13 |
+| 5. Be the source AI answers use | AI Overviews, ChatGPT, Claude and Perplexity: letting them in, checking what they say, being mentioned, and what to skip | 11 |
 | 6. News sites, blogs and Discover | Lasting guides, honest dates, large images, favorites | 6 |
 | 7. Shops, software and services | Product pages, comparisons, sold out pages, feeds | 5 |
 | 8. Local businesses | Business Profile, reviews, pages for real places | 3 |
-| 9. Earn links and a name | Things worth linking to, clean links | 3 |
-| 10. Keep it alive | Refresh, merge, delete last, redirects | 4 |
-| 11. When traffic drops | A calm order to find the cause | Steps |
+| 9. Earn links and a name | Things worth linking to, helping other sites first, clean links | 4 |
+| 10. Keep it alive | The numbers to watch and the ones to ignore, refresh, prepare for a Google update, sort pages into keep, improve, merge or remove, redirects | 7 |
+| 11. When traffic drops | A calm order to find the cause, and what to do after a spam update | Steps |
 | 12. Never do this | What gets a site demoted or removed | List |
 | 13. Myths to drop | Word count, keywords tag, E-E-A-T score and more | List |
 
@@ -63,6 +64,9 @@ cp -r seo-scout/seo-scout ~/.claude/skills/
 - "My traffic dropped last week. Find out why."
 - "What should I write next for my shop?"
 - "Get us into ChatGPT and AI Overviews."
+- "Why does ChatGPT name my competitor and not me?"
+- "Sort my old posts into keep, improve, merge or remove."
+- "Which numbers should I look at every month?"
 
 It works best with access to your Google Search Console data, which is free.
 
