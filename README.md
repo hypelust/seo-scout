@@ -2,7 +2,7 @@
 
 A skill for Claude that helps a site get found on Google and in AI answers, without tricks and without a paid tool.
 
-SEO Scout gives Claude 65 rules for choosing searches, reading competitors, writing pages and fixing traffic drops. Every rule says where it comes from, so you can tell an official rule from a habit.
+SEO Scout gives Claude 69 rules for choosing searches, reading competitors, writing pages and fixing traffic drops. Every rule says where it comes from, so you can tell an official rule from a habit.
 
 ## What makes it different
 
@@ -11,7 +11,7 @@ SEO Scout gives Claude 65 rules for choosing searches, reading competitors, writ
 - **It gives you the exact change.** You get the page, what it says now, the new text, why, and how sure the advice is.
 - **It checks AI answers properly.** AI tools give a different list almost every time, so it counts how often you are named over many tries, not your place in one answer.
 - **It stays honest.** No fake reviews, authors or dates, no bought links, and no promised positions.
-- **It is up to date.** Facts were checked in December 2026, including Google's December 2026 updates and what no longer works, such as FAQ results in Google.
+- **It is up to date.** Facts were checked in December 2026 and January 2027, including Google's December 2026 updates and what no longer works, such as FAQ results in Google.
 
 ## What's inside
 
@@ -23,9 +23,9 @@ SEO Scout gives Claude 65 rules for choosing searches, reading competitors, writ
 | 4. Build the best page | Answer first, an interview with the person who knows, the right shape, titles, headings, authors, dates, pictures, markup | 13 |
 | 5. Be the source AI answers use | AI Overviews, ChatGPT, Claude and Perplexity: letting them in, checking what they say, being mentioned, and what to skip | 11 |
 | 6. News sites, blogs and Discover | Lasting guides, honest dates, large images, favorites | 6 |
-| 7. Shops, software and services | Product pages, comparisons, sold out pages, feeds | 5 |
+| 7. Shops, software and services | Product pages, comparisons, sold out pages, free product listings, filters, buyer questions, what to do first | 8 |
 | 8. Local businesses | Business Profile, reviews, pages for real places | 3 |
-| 9. Earn links and a name | Things worth linking to, helping other sites first, clean links | 4 |
+| 9. Earn links and a name | Things worth linking to, who links to competitors and not to you, helping other sites first, clean links | 5 |
 | 10. Keep it alive | The numbers to watch and the ones to ignore, refresh, prepare for a Google update, sort pages into keep, improve, merge or remove, redirects | 7 |
 | 11. When traffic drops | A calm order to find the cause, and what to do after a spam update | Steps |
 | 12. Never do this | What gets a site demoted or removed | List |
@@ -67,6 +67,7 @@ cp -r seo-scout/seo-scout ~/.claude/skills/
 - "Why does ChatGPT name my competitor and not me?"
 - "Sort my old posts into keep, improve, merge or remove."
 - "Which numbers should I look at every month?"
+- "My shop has 3,000 products. What do I fix first?"
 
 It works best with access to your Google Search Console data, which is free.
 
