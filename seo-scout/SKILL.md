@@ -260,12 +260,34 @@ Rule: write the description instead of copying the maker's text, and add photos,
 **Fair comparisons**
 Rule: an "X or Y" page says honestly who each one is for, with facts that were checked and a date. (Practice)
 A page about "alternatives to" a competitor reaches people who are ready to change. Say where the competitor is better, who should stay with it and what changing costs, and check its prices on the day of writing. (Practice)
+When a fact about one side cannot be found, write "not stated" in the table instead of guessing. (Practice)
 
 **Sold out is not the end**
 Rule: keep the page when the product comes back, and offer alternatives. If it is gone for good, redirect to the closest match, or let it return 404 or 410. (Practice)
 
 **Product feeds**
-Rule: shops send their products to Google Merchant Center, so they can appear in shopping and AI results. (Google)
+Rule: shops send their products to Google Merchant Center and switch on free listings. They cost nothing and can show products in Search, Images, Lens, YouTube, Gemini and the Shopping tab. (Google)
+The price and stock in the feed are the same as on the page. Delivery and return rules can also be entered in Search Console, without a Merchant Center account. (Google)
+
+**Filters that do not flood**
+Rule: filters for size, color or price can create thousands of addresses with almost the same list. Decide which few are worth a search, and keep Google away from the rest. (Google)
+- Not worth a search: block them in robots.txt. A canonical or nofollow works less well over time. (Google)
+- Worth a search, such as "black running shoes": make it a real page with its own title, a short text and links to it. (Practice)
+- Use & between the filters in the address, and keep them in the same order. (Google)
+- A combination with no products answers with 404, not with a jump to another page. (Google)
+Example: 12 sizes, 10 colors and 6 prices make 720 addresses for one category, and only a handful of them are something people search for.
+
+**Questions on the product page**
+Rule: answer what buyers really ask, in plain words, on the product page itself. Take the questions from support messages, reviews and returns. (Practice)
+Example: "Does it fit a 13 inch laptop? Yes, up to 32 cm wide." helps more than three lines about quality.
+
+**What comes first in a shop**
+Rule: when time is short, work in this order. (Practice)
+1. Products in Merchant Center, and links from press and partners.
+2. Links between categories and products, filters under control, and questions and real reviews on product pages.
+3. Review markup. It can show stars, but it does not raise the position.
+4. Picture descriptions and page descriptions. They help people who cannot see the picture, and the click, so start with the best sellers.
+Example: a shop with 3,000 products and an empty feed fixes the feed before it writes 3,000 descriptions.
 
 ## 8. Local businesses
 **Complete profile**
@@ -284,6 +306,13 @@ A page of figures on one topic works too, when every number has its year and a f
 
 **Start with people who know you**
 Rule: partners, suppliers, customers, events, and sites that mention the name without a link. (Practice)
+
+**Who links to them and not to you**
+Rule: look for sites that link to two or more competitors and not to you. They already write about the topic, so they are the best ones to contact. (Practice)
+A free way: in Bing Webmaster Tools open Backlinks, then Similar Sites, and compare your site with any other one.
+For each site write down why it links to them: a list, a test, an interview, a partner page. If the same reason fits you, write to it with "Help first" below. If not, leave it.
+First check that links are the real problem. When the pages above you have about as many links as yours, improve the page instead.
+Nobody can "steal" a link. The other site decides, and the competitor keeps its own.
 
 **Help first**
 Rule: write to a site with something that makes its page better, and ask for nothing in the first message. (Practice)
@@ -401,13 +430,16 @@ Rules for the work itself:
 - Before removing anything: is there a full list, a copy of the pages, a redirect list and a yes from the user?
 - Is the image large enough for Discover, if this is news?
 - Is everything on the phone version that is on the computer version?
+- In a shop: is the product feed complete, and are the filters under control?
 - Is the date of the change written down, so it can be measured?
 - Do the numbers in the report lead to sales, calls or leads?
 
-## Sources (checked December 2026)
+## Sources (checked December 2026 and January 2027)
 - Google spam policies: https://developers.google.com/search/docs/essentials/spam-policies
 - Google SEO starter guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 - Google, filters in Search Console: https://support.google.com/webmasters/answer/17011165
+- Google, filters in shops: https://developers.google.com/crawling/docs/faceted-navigation
+- Google, free product listings: https://support.google.com/merchants/answer/13889434
 - Google Analytics, AI Assistant channel (May 2026): https://support.google.com/analytics/answer/9164320
 - Google, lab tests and real visitors: https://web.dev/articles/lab-and-field-data-differences
 - Microsoft, AI Performance in Bing Webmaster Tools: https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
