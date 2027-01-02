@@ -33,6 +33,7 @@ Do not run everything. Choose what fits the request:
 - **"Audit my site."** Parts 1 to 4, then 9, and the part for its type (6, 7 or 8).
 - **"My traffic dropped."** Part 11 first.
 - **"A Google update is coming."** Part 10, "Before an update".
+- **"We are changing the design or moving the site."** Part 10, "A photo before the redesign".
 - **"Get us into ChatGPT or AI Overviews."** Parts 1, 4 and 5.
 - **"Why does ChatGPT name my competitor and not me?"** Part 5, starting with "Ask the AI tools yourself".
 
@@ -53,6 +54,7 @@ Rule: the same page must not live on several addresses (with and without www, ht
 
 **Words are in the page**
 Rule: the main text and links appear in the page itself, not only after a click or a slow script. Compare the page source with what the screen shows. (Google)
+Google reads only the first 2 MB of a page's HTML. Most pages never come close, but pictures or long lists of data pasted into the code can push the text past that point. (Google)
 
 **The phone version counts**
 Rule: Google reads and ranks the phone version of a page. The text, headings, links, pictures and markup there are the same as on a computer, and the main text does not wait for a tap to load. (Google)
@@ -72,6 +74,12 @@ Speed rarely beats a better answer. Fix it when it is poor, then go back to cont
 
 **Each language on its own address**
 Rule: every language version has its own URL, links to the others with hreflang, and is never forced on people by their location. (Google)
+Every version names itself and all the others, and the others name it back, or Google may ignore the whole set. Use the real codes: en-GB and not en-UK, ja and not jp. (Google)
+
+**Tell Bing at once**
+Rule: send new, changed and removed addresses to Bing with IndexNow. It is free, and many WordPress SEO plugins and Cloudflare can do it by themselves. (Microsoft)
+Send only what changed today, not the whole old site. It is a notice and no promise: each search engine still decides what it keeps. (Microsoft)
+Google does not take part, so for Google the sitemap does this job. Microsoft's Copilot works with Bing, so this also helps new pages to be found there.
 
 ## 2. Choose searches worth winning
 **Start with what almost works**
@@ -136,6 +144,11 @@ Rule: before writing, interview the owner or an expert for ten minutes and build
 Example: a plumber who says "I replace this part in half of the houses built before 1990" gives the page something no other page has.
 Use only what was really said, and let the person read it before it goes live.
 
+**Check every number at its source**
+Rule: before a page goes live, open the first source of every number, date and claim. Find the number there, and check its year, its country and what was counted. (Practice)
+Ten sites that repeat the same number are one source, not ten. If the first source cannot be found, leave the number out.
+Example: "60% of shoppers leave" turns out to be a survey of 200 people in one country, six years ago. Say exactly that, or drop it.
+
 **The right shape**
 Rule: the kind of search decides the order of the page. (Practice)
 - "Best ..." names the real options one by one: what it is, who it is for, why it is here, and one honest weakness.
@@ -196,6 +209,12 @@ Check: turn JavaScript off, reload the page, and look for those facts.
 **Be worth quoting**
 Rule: state facts clearly, with the number, the date and the source next to each other, and offer something first-hand. A sentence should still make sense when it stands alone. (Practice)
 
+**Easy for AI helpers to use**
+Rule: some people now let an AI assistant compare, fill in and order for them. It reads the page's code, takes screenshots, and uses the same hidden description of buttons and fields that screen readers use. (Google)
+So use real buttons and links, a label on every field, names that say what happens, and a page that does not move while it loads. OpenAI gives the same advice for ChatGPT. (OpenAI)
+Example: a picture that opens the cart when clicked is invisible to such a helper. A button called "Add to cart" is not.
+This is about being usable, and not a way to rank higher. What helps a blind visitor helps the assistant too.
+
 **Ask the AI tools yourself**
 Rule: write 5 to 10 questions a real buyer would ask, most of them without the brand name. Ask each one several times in ChatGPT, Google's AI answers, Perplexity and Claude, every time in a new chat with memory off. (Practice)
 For every answer write down: was the site named, was it linked, which pages were the sources, who else was named, and was anything wrong.
@@ -239,6 +258,13 @@ Rule: use one page that is updated, such as /release-dates/, instead of a new pa
 **Never promise what is not known**
 Rule: do not present a rumor as a confirmed date or price. Pages that promise an answer that does not exist are on Google's list of warning signs. (Google)
 
+**Tag pages on a diet**
+Rule: a tag gets its own page in Google only when people search for it and enough posts stand behind it, about five or more. (Practice)
+- Join doubles: "Jordan", "Jordans" and "Air Jordan" become one tag.
+- A tag with one or two posts gets noindex, or goes away. Look at its visits and links first.
+- A tag that people do search for becomes a real page: its own title, two lines of text and the best posts on top.
+Example: a news site with 900 posts and 2,300 tags has more tag pages than articles, and most of them show the same post again.
+
 **Ready for Discover**
 Rule: a large image at least 1200 px wide in 16:9, the tag max-image-preview:large, no logo or text-heavy image, and a headline that tells the truth without teasing. (Google)
 Discover visits come and go, so treat them as a bonus.
@@ -253,6 +279,12 @@ Since December 2026 a favorite site is also more likely to show up for that read
 ## 7. Shops, software and services
 **Pages for every buying step**
 Rule: cover the category, the product, the comparison, the price and the "how do I" question. Most sites only have the product page. (Practice)
+
+**Pages from a list**
+Rule: pages made from a table, one for each city, model or size, are fine when each one has facts that no other page on the site has. Swapping only the name is spam. (Google)
+Test: cover the name. Can you still tell which page it is?
+Start with 20 to 50 pages. Wait until Google has indexed them and people visit them, then add more. (Practice)
+Example: "Jordan 4 release date" has its own photo, price, shops and past prices. "Jordan 4 in Ohio" and "Jordan 4 in Texas" say the same thing twice.
 
 **Own words on product pages**
 Rule: write the description instead of copying the maker's text, and add photos, sizes, stock, delivery and real reviews. Pages with only copied merchant text count as thin. (Google)
@@ -336,6 +368,24 @@ Rule: follow what brings money and leave the rest. (Practice)
 - Glance at: average position and impressions. They change with every new search the site appears for, so a falling average can be good news.
 - Ignore: authority scores, the total number of keywords, and a perfect speed score.
 Example: a shop goes from 4,000 to 2,500 visits and sells more, because the lost visits only wanted a picture.
+
+**Ten minutes a week**
+Rule: look at the same four things every week, so a problem is found in days and not in months. (Practice)
+1. Clicks of the last 28 days next to the 28 days before.
+2. Searches and pages that lost more than 20%. Skip the ones with only a few clicks, because they jump by themselves.
+3. Main pages that are no longer indexed.
+4. Manual actions and security messages.
+Write one line for each finding: what happened, and what to do. Nothing found is a good week too.
+
+**A photo before the redesign**
+Rule: before a new theme, a redesign or a move, save how the main pages look to Google, and compare right after the launch. (Practice)
+For each page save: the address and its answer (200), title, description, noindex, canonical, headings, markup, and the number of words and links.
+Most losses after a redesign are small things nobody saw: a noindex left over from the test site, new addresses without redirects, titles replaced by the theme, text that now loads only with a script.
+Example: 30 pages in one table, before and after, and every difference is either wanted or fixed the same day.
+
+**Do not lose what worked**
+Rule: before rewriting a page that already gets visits, list what it has: the questions it answers, its own photos and numbers, tables, and links in both directions. After the rewrite, everything on the list is still there or was dropped on purpose. (Practice)
+Keep the address, and keep the part that answers the search people come from.
 
 **Before an update**
 Rule: Google sometimes announces a core update weeks ahead and says what it looks at. Read the note on the Google Search Status Dashboard, save the clicks and positions of the main pages while things are calm, and finish real improvements first. No panic changes. (Google)
@@ -431,6 +481,9 @@ Rules for the work itself:
 - Is the image large enough for Discover, if this is news?
 - Is everything on the phone version that is on the computer version?
 - In a shop: is the product feed complete, and are the filters under control?
+- Was every number opened at its first source?
+- Before a redesign: is there a table of how the main pages were, and was it compared after the launch?
+- Do tag pages and pages from a list each show something no other page shows?
 - Is the date of the change written down, so it can be measured?
 - Do the numbers in the report lead to sales, calls or leads?
 
@@ -463,6 +516,11 @@ Rules for the work itself:
 - Google language versions: https://developers.google.com/search/docs/specialty/international/localized-versions
 - Google links: https://developers.google.com/search/docs/crawling-indexing/links-crawlable
 - Google page speed: https://developers.google.com/search/docs/appearance/core-web-vitals
+- Google, how much of a page is read: https://developers.google.com/search/blog/2026/03/crawler-blog-post
+- Google, websites that AI assistants can use: https://web.dev/articles/ai-agent-site-ux
+- OpenAI, the same for ChatGPT: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq
+- IndexNow, who takes part and what to send: https://www.indexnow.org/faq
+- Microsoft, when to use IndexNow: https://blogs.bing.com/webmaster/September-2024/IndexNow-When-and-How-Websites-Should-Notify-Search-Engines
 - Google Business Profile: https://support.google.com/business/answer/2911778
 - OpenAI crawlers: https://developers.openai.com/api/docs/bots
 - Google, control for AI features in Search: https://support.google.com/webmasters/answer/16908024
@@ -473,3 +531,9 @@ Rules for the work itself:
 - Vercel and MERJ, AI crawlers and scripts: https://vercel.com/blog/the-rise-of-the-ai-crawler
 - Ahrefs, AI Overviews and clicks: https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/
 - Cision, State of the Media 2026: https://www.cision.com/resources/articles/pr-lessons-state-of-the-media/
+
+## Credits
+Some rules are based on ideas from these skills, checked at the source and rewritten in our own words:
+- Claude SEO and Claude Blog by AgriciDaniel, https://github.com/AgriciDaniel/claude-seo and https://github.com/AgriciDaniel/claude-blog, MIT License, Copyright (c) 2025-2026 AgriciDaniel
+- Google Search Console MCP by Amin Foroutan (the weekly look), https://github.com/AminForou/mcp-gsc, MIT License, Copyright (c) 2025 Amin Foroutan
+- AI Marketing Skills by Single Grain (keeping what worked), https://github.com/ericosiu/ai-marketing-skills, MIT License, Copyright (c) 2026 Single Grain
